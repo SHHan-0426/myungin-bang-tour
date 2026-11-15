@@ -20,8 +20,44 @@
     ],
     "cafeUrl": "https://cafe.daum.net/redtraintour"
   },
-  "lastSync": "2026-11-08T18:10:13+09:00",
+  "lastSync": "2026-11-15T19:12:27+09:00",
   "posts": [
+    {
+      "bid": "S2Ss",
+      "pid": "30",
+      "title": "(문의)2027년 나오시마 베네세하우스 숙박 상품",
+      "year": 2027,
+      "season": "봄",
+      "region": "해외",
+      "country": "해외",
+      "posted": "2026-11-12",
+      "views": 45,
+      "comments": 0
+    },
+    {
+      "bid": "1fXs",
+      "pid": "1090",
+      "title": "12월30(수)-명인방 송년여행",
+      "year": 2026,
+      "season": "겨울",
+      "region": "전국",
+      "posted": "2026-11-14",
+      "views": 193,
+      "comments": 16,
+      "image": "https://img1.daumcdn.net/thumb/R500x0/?fname=https://t1.daumcdn.net/cafeattach/117eG/c980ba8e728e1e89a16152bbb8c06e2292313e47"
+    },
+    {
+      "bid": "1fXs",
+      "pid": "1089",
+      "title": "2026 12월 16(수)-강릉 시립 미술관 솔올 & 뮤지엄 산",
+      "year": 2026,
+      "season": "겨울",
+      "region": "강원",
+      "posted": "2026-11-13",
+      "views": 108,
+      "comments": 3,
+      "image": "https://img1.daumcdn.net/thumb/R500x0/?fname=https://t1.daumcdn.net/cafeattach/117eG/465c7b31e0787dcb6b76063a94cafcdb3cca80c1"
+    },
     {
       "bid": "S7cl",
       "pid": "6",
